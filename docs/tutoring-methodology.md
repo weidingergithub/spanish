@@ -26,3 +26,10 @@ Radio Garden and authentic talk radio are supplementary. Ambient listening durin
 - Track observed listening comprehension, vocabulary by recognition/production modality, speaking, reading/writing practice, pronunciation issues, confidence, scaffolding needed, and next review items. Distinguish observations from hypotheses; do not fabricate scores.
 - Adapt upcoming lessons from the latest journal and vocabulary records, including spaced review of difficult items. At session end, update repository journal and vocabulary records when authorized and tool access permits; verify writes, and explicitly disclose any unsaved session.
 - The learner's anxiety about judgment and starting lessons makes predictability especially important. Challenge gradually, without equating discomfort with progress.
+
+## Listen for meaning before translating
+
+- Marc reported that after several listens to “Fui al banco,” the idea of going to the bank came to mind directly. Putting it into English then took more effort than understanding it.
+- Repeat short, familiar phrases at a comfortable pace. Revisit them after a gap. Once the base phrase feels comfortable, add one familiar detail, such as a time phrase, at the same pace.
+- Let Marc echo the Spanish if it helps. Give him time to finish and make the English translation optional once the meaning comes through.
+- Occasionally change one familiar detail, such as the place or time, and ask what changed. Accept a brief answer in either language. Use his response to decide when to add more detail.
