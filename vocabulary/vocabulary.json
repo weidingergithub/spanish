@@ -1,5 +1,141 @@
 {
   "schema_version": 1,
-  "items": [],
+  "items": [
+    {
+      "expression": "banco",
+      "meaning": "bank",
+      "example": "Fui al banco.",
+      "regional_usage": null,
+      "source_reference": "lessons/2026-11-27.md",
+      "listening_history": [
+        {
+          "date": "2026-11-27",
+          "observation": "Recognized in context. After repeated listening, Marc reported that the phrase brought the idea to mind before the English translation."
+        }
+      ],
+      "reading_history": [],
+      "production_history": []
+    },
+    {
+      "expression": "parque",
+      "meaning": "park",
+      "example": "Esta tarde fui al parque.",
+      "regional_usage": null,
+      "source_reference": "lessons/2026-11-27.md",
+      "listening_history": [
+        {
+          "date": "2026-11-27",
+          "observation": "Recognized the destination and gave the meaning of the sentence."
+        }
+      ],
+      "reading_history": [],
+      "production_history": []
+    },
+    {
+      "expression": "tienda",
+      "meaning": "store",
+      "example": "Esta mañana fui a la tienda.",
+      "regional_usage": null,
+      "source_reference": "lessons/2026-11-27.md",
+      "listening_history": [
+        {
+          "date": "2026-11-27",
+          "observation": "Recognized the destination even when the time phrase was initially confused."
+        }
+      ],
+      "reading_history": [],
+      "production_history": []
+    },
+    {
+      "expression": "trabajo",
+      "meaning": "work",
+      "example": "Esta mañana fui a mi trabajo.",
+      "regional_usage": null,
+      "source_reference": "lessons/2026-11-27.md",
+      "listening_history": [
+        {
+          "date": "2026-11-27",
+          "observation": "Recognized the destination. Needed a replay to correct the echo to “a mi trabajo.”"
+        }
+      ],
+      "reading_history": [],
+      "production_history": []
+    },
+    {
+      "expression": "esta mañana",
+      "meaning": "this morning",
+      "example": "Esta mañana fui a la tienda.",
+      "regional_usage": null,
+      "source_reference": "lessons/2026-11-27.md",
+      "listening_history": [
+        {
+          "date": "2026-11-27",
+          "observation": "Recognized in some sentences. Initially interpreted it as afternoon in the store sentence, then self-corrected. Revisit alongside “esta tarde.”"
+        }
+      ],
+      "reading_history": [],
+      "production_history": []
+    },
+    {
+      "expression": "esta tarde",
+      "meaning": "this afternoon",
+      "example": "Esta tarde fui a la tienda.",
+      "regional_usage": null,
+      "source_reference": "lessons/2026-11-27.md",
+      "listening_history": [
+        {
+          "date": "2026-11-27",
+          "observation": "Recognized and gave the meaning in context. Revisit alongside “esta mañana.”"
+        }
+      ],
+      "reading_history": [],
+      "production_history": []
+    },
+    {
+      "expression": "fui",
+      "meaning": "I went",
+      "example": "Fui al banco.",
+      "regional_usage": null,
+      "source_reference": "lessons/2026-11-27.md",
+      "listening_history": [
+        {
+          "date": "2026-11-27",
+          "observation": "Recognized in familiar destination phrases. “Fuiste” in a question needed a replay and clarification."
+        }
+      ],
+      "reading_history": [],
+      "production_history": []
+    },
+    {
+      "expression": "hermano",
+      "meaning": "brother",
+      "example": "Esta tarde fui al parque con mi hermano.",
+      "regional_usage": null,
+      "source_reference": "lessons/2026-11-27.md",
+      "listening_history": [
+        {
+          "date": "2026-11-27",
+          "observation": "Recognized after the companion phrase was replayed. In an earlier prompt, initially heard “mi amigo.”"
+        }
+      ],
+      "reading_history": [],
+      "production_history": []
+    },
+    {
+      "expression": "amigo",
+      "meaning": "friend",
+      "example": "Esta tarde fui a la tienda con mi amigo.",
+      "regional_usage": null,
+      "source_reference": "lessons/2026-11-27.md",
+      "listening_history": [
+        {
+          "date": "2026-11-27",
+          "observation": "Recognized the companion and gave the meaning in context."
+        }
+      ],
+      "reading_history": [],
+      "production_history": []
+    }
+  ],
   "notes": "Future items should track expression, meaning, example, regional usage, audio/source reference, and separate listening, reading and production review histories. No proficiency or review scores are invented."
 }
