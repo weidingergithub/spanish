@@ -25,5 +25,9 @@
 
 Advance by demonstrated ability and comfort, not fixed calendar dates. Initial launch agreed: guided 15-minute sessions, provisionally five days weekly for the first two weeks; gradually increase duration when comfortable. See tutoring methodology for session structure. Ambient listening is optional extra exposure, not a substitute for focused practice.
 
+## Current practice target
+
+As of November 27, 2026, aim for about 30 minutes of Spanish practice per day as a flexible target for now. Adjust session length to Marc’s availability and comfort. Use the tutoring methodology to guide the pace and structure.
+
 ## Evaluation
 Track comprehension on unseen clips, number and type of prompts, vocabulary retention by modality, conversational duration, reading and writing practice, learner confidence, and pronunciation issues actually observed. Never infer a precise CEFR level from reading history alone.
