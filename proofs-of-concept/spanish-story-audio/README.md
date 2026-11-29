@@ -33,6 +33,8 @@ The renderer uses [pilot.tsv](pilot.tsv) by default and produces an MP3 and MP4 
 
 ## Scale to the full story
 
+A full-story smoke test with Piper generated a 3-minute-35-second MP4 from all 65 cues. FFmpeg decoded the video through to the end without errors.
+
 1. Audition the two samples at comparable volume. Choose the voice and pace that make short phrases easiest to recognize by ear.
 2. Run `python render.py piper --script story.tsv --output full` for Claude or change `piper` to `edge` for Dalia. The 65 cues cover the full narrative. For chapter-length clips, split the TSV at the three headings in the transcript and keep the header in each input.
 3. Review questions, names, dialogue transitions and the longest caption pairs. Keep the captions on one combined video layer so both languages remain visible together. In practice, listen to the MP3 first, then replay with the video or transcript if a phrase gets lost.
