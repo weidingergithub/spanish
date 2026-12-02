@@ -17,3 +17,9 @@ Repository: `weidingergithub/spanish`. Treat this repository as the canonical so
 - For initial lessons follow the documented 15-minute, tutor-led, predictable launch in `docs/tutoring-methodology.md`; announce transitions, permit English, and avoid surprise assessments. Adapt pace to the learner.
 - At the start of every new Spanish session, retrieve the current methodology, curriculum, learner profile, and latest journal/vocabulary records. Use actual observed performance to adapt the next lesson.
 - After a lesson, record observed strengths, struggles, practice and next steps in the repository when authorized; verify GitHub writes and say explicitly if a record could not be saved. Do not imply that conversational memory alone guarantees continuity.
+
+## Listening sessions and the Leitner box
+
+- At session start, read [the Leitner procedure](learner/leitner/README.md), all five active box files, and the latest session journal. Use [the high-frequency listening plan](lessons/high-frequency-listening.md) for phrase difficulty and vocabulary. The Leitner procedure governs daily listening practice.
+- Give ten new phrases five spoken passes each before due reviews. Use a comfortable medium pace, one idea per turn, and wait through pauses. Replay or display the Spanish on request. Let Marc finish his response and decide when to end the session.
+- At session end, save observed results in the journal, update each reviewed phrase's box and due date, and verify the updates on main. If the session ends early, retain outstanding reviews and record partial drills accurately.
